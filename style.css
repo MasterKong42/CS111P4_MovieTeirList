@@ -1,0 +1,249 @@
+/* GENERAL PAGE STYLING */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeeee;
+    margin: 0;
+    padding: 0;
+    color: #222222;
+}
+
+.container {
+    width: 90%;
+    max-width: 700px;
+    margin: 40px auto;
+}
+
+.page {
+    background-color: white;
+    min-height: 650px;
+    padding: 25px;
+    border: 2px solid #333333;
+    border-radius: 12px;
+    position: relative;
+}
+
+.hidden {
+    display: none;
+}
+
+
+/* HEADER */
+
+header {
+    text-align: center;
+    border-bottom: 2px solid #333333;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 30px;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+header p {
+    color: #777777;
+    margin-top: 5px;
+}
+
+
+/* HOMEPAGE LEADERBOARD */
+
+.leaderboard-container {
+    height: 440px;
+    overflow-y: auto;
+    border: 2px solid #444444;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.leaderboard-container h2 {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 0;
+    margin-bottom: 15px;
+}
+
+.movie-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #555555;
+    border-radius: 6px;
+    padding: 15px;
+    margin-bottom: 12px;
+    min-height: 65px;
+    background-color: #fafafa;
+}
+
+.movie-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    min-width: 0;
+}
+
+.movie-position {
+    font-size: 19px;
+    font-weight: bold;
+    min-width: 35px;
+}
+
+.movie-name {
+    font-size: 17px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.movie-score {
+    font-size: 15px;
+    color: #555555;
+    white-space: nowrap;
+}
+
+.empty-message {
+    text-align: center;
+    color: #888888;
+    padding: 40px 10px;
+}
+
+
+/* ADD BUTTON */
+
+.add-button {
+    display: block;
+    margin: 20px auto 0;
+    width: 55px;
+    height: 55px;
+    border: 2px solid #333333;
+    border-radius: 50%;
+    background-color: white;
+    font-size: 35px;
+    cursor: pointer;
+}
+
+.add-button:hover {
+    background-color: #dddddd;
+}
+
+
+/* ADD MOVIE PAGE */
+
+.form-container {
+    border: 2px solid #555555;
+    border-radius: 8px;
+    padding: 25px;
+    min-height: 400px;
+}
+
+.back-button {
+    background: none;
+    border: none;
+    font-size: 15px;
+    cursor: pointer;
+    margin-bottom: 25px;
+}
+
+.back-button:hover {
+    text-decoration: underline;
+}
+
+.form-group {
+    margin-bottom: 25px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border: 1px solid #777777;
+    border-radius: 5px;
+}
+
+
+/* RANK PREVIEW */
+
+.rank-preview {
+    background-color: #eeeeee;
+    border: 1px solid #999999;
+    border-radius: 6px;
+    padding: 15px;
+    margin-top: 30px;
+    text-align: center;
+}
+
+.rank-preview h3 {
+    margin-top: 0;
+}
+
+.rank-preview p {
+    margin-bottom: 0;
+    font-size: 16px;
+}
+
+
+/* SUBMIT BUTTON */
+
+.submit-button {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    margin-top: 25px;
+    background-color: #333333;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.submit-button:hover {
+    background-color: #555555;
+}
+
+
+/* ERROR MESSAGE */
+
+#error-message {
+    color: #c0392b;
+    text-align: center;
+    font-size: 14px;
+}
+
+
+/* SMALL SCREENS */
+
+@media (max-width: 500px) {
+
+    .container {
+        width: 95%;
+        margin: 15px auto;
+    }
+
+    .page {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .leaderboard-container {
+        height: 420px;
+    }
+
+}
